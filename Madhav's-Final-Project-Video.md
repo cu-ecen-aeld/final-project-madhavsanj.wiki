@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of Madhav Appanaboyina's contribution to the AESD Final Project: Audio Playback Processor
+This page provide's an overview of Madhav Appanaboyina's contribution to the AESD Final Project: Embedded Linux Audio Playback Processor
 
 # Video Outline
 See <TODO: insert link to video>
