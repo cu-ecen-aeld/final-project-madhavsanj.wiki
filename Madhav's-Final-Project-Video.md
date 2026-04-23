@@ -3,7 +3,7 @@
 This page provide's an overview of Madhav Appanaboyina's contribution to the AESD Final Project: Embedded Linux Audio Playback Processor
 
 # Video Outline
-See <TODO: insert link to video>
+See <https://drive.google.com/file/d/1ZNfCJ2JIYTn9lr37PoKdMIN3XP38qvSA/view?usp=sharing>
 
 The video demonstrates:
 * Functionality of the shell script which acts as the user-side controller interface for the audio processor.
